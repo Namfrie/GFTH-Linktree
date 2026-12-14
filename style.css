@@ -7,7 +7,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #000000, #960b0b, #ffee07);
+    background: linear-gradient(135deg, #000000da, #960b0b, #ffee07d7);
     color: rgb(255, 255, 255);
     min-height: 100vh;
     display: flex;
@@ -52,6 +52,12 @@ h1 {
     margin-bottom: 10px;
 }
 
+h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-family: Arial;
+}
+
 .beschreibung {
     color: #cccccc;
     margin-bottom: 30px;
@@ -75,7 +81,7 @@ h1 {
 }
 
 .links a:hover {
-    background: #8ec5fc;
+    background: #bdbcbc;
     transform: translateY(-4px);
 }
 
